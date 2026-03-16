@@ -1,0 +1,8 @@
+{
+  "name": "claude-mobile-skills",
+  "description": "A collection of skills for interacting with Android devices via adb in Claude Code. Includes screenshot capture, screen inspection, and more.",
+  "author": {
+    "name": "JungSang You",
+    "email": "yjs@lnrgame.com"
+  }
+}
