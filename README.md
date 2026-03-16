@@ -17,7 +17,7 @@ Take a screenshot from a connected Android device and attach it to the conversat
 ## Installation
 
 ```
-/install-plugin https://github.com/AmazeVR/claude-mobile-skills
+/install-plugin https://github.com/yjsplay2002/claude-mobile-skills
 ```
 
 ## License
